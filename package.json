@@ -1,0 +1,20 @@
+{
+  "name": "wish-island",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Wish Island (许愿岛) — a community platform for software build wishes (MVP)",
+  "scripts": {
+    "dev": "concurrently -n web,api -c cyan,magenta \"pnpm --filter @wish-island/web dev\" \"python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000 --app-dir apps/api\"",
+    "dev:web": "pnpm --filter @wish-island/web dev",
+    "dev:api": "python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000 --app-dir apps/api",
+    "build": "pnpm --filter @wish-island/web build",
+    "lint": "pnpm --filter @wish-island/web lint"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}

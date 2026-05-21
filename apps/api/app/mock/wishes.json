@@ -1,0 +1,1208 @@
+[
+  {
+    "id": "wsh_0001to",
+    "title": "一个能识别截图里手写公式的 OCR 工具",
+    "description": "上课/会议时把白板手写的数学公式拍下来，自动识别为 LaTeX，可直接粘贴到 Notion/Obsidian。",
+    "category": "tool",
+    "cover_url": "/brand/cover-placeholder-2.png",
+    "tags": [
+      "OCR",
+      "LaTeX",
+      "学习"
+    ],
+    "wisher": {
+      "id": "usr_0001",
+      "name": "秋禾",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-01T14:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 28,
+      "views": 112,
+      "comments": 2
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0002to",
+    "title": "Markdown 笔记里的「闪念」批量归档器",
+    "description": "把每天写的零散闪念按主题自动聚类，生成周报，附原始链接。",
+    "category": "tool",
+    "cover_url": "/brand/cover-placeholder-3.png",
+    "tags": [
+      "Markdown",
+      "知识管理",
+      "AI"
+    ],
+    "wisher": {
+      "id": "usr_0002",
+      "name": "南屿",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-01T19:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 57,
+      "views": 285,
+      "comments": 7
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0003to",
+    "title": "一个安静的番茄钟，但能识别我是不是在划水",
+    "description": "基于桌面活动判断专注度，被动统计，不打扰；周末导出可视化报告。",
+    "category": "tool",
+    "cover_url": "/brand/cover-placeholder-4.png",
+    "tags": [
+      "专注",
+      "番茄钟",
+      "可视化"
+    ],
+    "wisher": {
+      "id": "usr_0003",
+      "name": "雾岚",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-02T00:00:00+00:00",
+    "status": "claimed",
+    "stats": {
+      "likes": 94,
+      "views": 564,
+      "comments": 12
+    },
+    "maker": {
+      "id": "mkr_aitune",
+      "kind": "ai",
+      "name": "Echo-Tuner-δ",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "AI 模型微调与 prompt 工程",
+      "delivered_count": 18
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0003",
+        "wish_id": "wsh_0003to",
+        "maker_id": "mkr_aitune",
+        "status": "queued",
+        "created_at": "2026-05-02T06:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0004to",
+    "title": "给独立开发者的极简发票生成器",
+    "description": "输入项目名 + 金额 + 客户，导出符合国内增值税电子普票格式的 PDF。",
+    "category": "tool",
+    "cover_url": "/brand/cover-placeholder-5.png",
+    "tags": [
+      "独立开发",
+      "发票",
+      "PDF"
+    ],
+    "wisher": {
+      "id": "usr_0004",
+      "name": "明野",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-02T05:00:00+00:00",
+    "status": "building",
+    "stats": {
+      "likes": 123,
+      "views": 861,
+      "comments": 17
+    },
+    "maker": {
+      "id": "mkr_humn_lin",
+      "kind": "human",
+      "name": "林南舟",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "独立开发，前端 / 全栈 8 年",
+      "delivered_count": 12
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0004",
+        "wish_id": "wsh_0004to",
+        "maker_id": "mkr_humn_lin",
+        "status": "in_progress",
+        "created_at": "2026-05-02T13:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0005to",
+    "title": "屏幕色温随写作类型自动切换的小工具",
+    "description": "写代码时偏冷色，写文章时偏暖色，状态栏点一下手动切换。",
+    "category": "tool",
+    "cover_url": "/brand/cover-placeholder-6.png",
+    "tags": [
+      "色温",
+      "写作",
+      "护眼"
+    ],
+    "wisher": {
+      "id": "usr_0005",
+      "name": "溪雨",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-02T10:00:00+00:00",
+    "status": "delivered",
+    "stats": {
+      "likes": 201,
+      "views": 603,
+      "comments": 28
+    },
+    "maker": {
+      "id": "mkr_humn_zhao",
+      "kind": "human",
+      "name": "赵清晏",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "设计驱动的小工具作者",
+      "delivered_count": 9
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0005",
+        "wish_id": "wsh_0005to",
+        "maker_id": "mkr_humn_zhao",
+        "status": "done",
+        "created_at": "2026-05-02T20:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0006to",
+    "title": "一键把视频字幕扒下来翻译成中文 SRT",
+    "description": "支持 YouTube / Bilibili / 本地 mp4，离线 whisper + 在线翻译双引擎。",
+    "category": "tool",
+    "cover_url": "/brand/cover-placeholder-1.png",
+    "tags": [
+      "字幕",
+      "翻译",
+      "音视频"
+    ],
+    "wisher": {
+      "id": "usr_0006",
+      "name": "听潮",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-02T15:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 348,
+      "views": 1392,
+      "comments": 47
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0007to",
+    "title": "记账但只记「让你后悔的支出」",
+    "description": "每天问一次今天有没有花后悔的钱，月底生成如果当时没花会怎样的可视化。",
+    "category": "tool",
+    "cover_url": "/brand/cover-placeholder-2.png",
+    "tags": [
+      "记账",
+      "行为",
+      "可视化"
+    ],
+    "wisher": {
+      "id": "usr_0007",
+      "name": "子青",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-02T20:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 512,
+      "views": 2560,
+      "comments": 62
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0008to",
+    "title": "浏览器收藏夹自动按主题聚类的小工具",
+    "description": "每周扫一次书签，自动归类为「未读 / 工具箱 / 灵感库」，生成可分享周报。",
+    "category": "tool",
+    "cover_url": "/brand/cover-placeholder-3.png",
+    "tags": [
+      "收藏夹",
+      "聚类",
+      "效率"
+    ],
+    "wisher": {
+      "id": "usr_0008",
+      "name": "岸鸥",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-03T01:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 777,
+      "views": 4662,
+      "comments": 96
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0009we",
+    "title": "小众独立游戏的口碑聚合站",
+    "description": "抓取 itch.io / Steam / NGA 的评测，按治愈/烧脑/恋爱模拟等标签重新聚合。",
+    "category": "website",
+    "cover_url": "/brand/cover-placeholder-4.png",
+    "tags": [
+      "独立游戏",
+      "聚合",
+      "评测"
+    ],
+    "wisher": {
+      "id": "usr_0009",
+      "name": "远星",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-03T06:00:00+00:00",
+    "status": "claimed",
+    "stats": {
+      "likes": 1024,
+      "views": 7168,
+      "comments": 128
+    },
+    "maker": {
+      "id": "mkr_aiarter",
+      "kind": "ai",
+      "name": "Lumi-Designer-β",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "品牌视觉与小游戏出图 Agent",
+      "delivered_count": 22
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0009",
+        "wish_id": "wsh_0009we",
+        "maker_id": "mkr_aiarter",
+        "status": "queued",
+        "created_at": "2026-05-04T00:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0010we",
+    "title": "一个只展示「极简文学短篇」的网站",
+    "description": "每天一篇 800 字以内的短篇，作者可投稿，读者可订阅。",
+    "category": "website",
+    "cover_url": "/brand/cover-placeholder-5.png",
+    "tags": [
+      "文学",
+      "内容",
+      "订阅"
+    ],
+    "wisher": {
+      "id": "usr_0010",
+      "name": "拂林",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-03T11:00:00+00:00",
+    "status": "building",
+    "stats": {
+      "likes": 12,
+      "views": 36,
+      "comments": 2
+    },
+    "maker": {
+      "id": "mkr_aifast",
+      "kind": "ai",
+      "name": "Nimbus-Quick-γ",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "极速原型构建，1 小时内出可演示版本",
+      "delivered_count": 63
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0010",
+        "wish_id": "wsh_0010we",
+        "maker_id": "mkr_aifast",
+        "status": "in_progress",
+        "created_at": "2026-05-04T07:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0011we",
+    "title": "帮独立咖啡馆做一个能下单的极简单页",
+    "description": "不要复杂后台，店主用微信小程序扫码改菜单，前端是极简风的 SPA。",
+    "category": "website",
+    "cover_url": "/brand/cover-placeholder-6.png",
+    "tags": [
+      "咖啡",
+      "单页",
+      "SPA"
+    ],
+    "wisher": {
+      "id": "usr_0011",
+      "name": "言止",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-03T16:00:00+00:00",
+    "status": "delivered",
+    "stats": {
+      "likes": 28,
+      "views": 112,
+      "comments": 5
+    },
+    "maker": {
+      "id": "mkr_aitune",
+      "kind": "ai",
+      "name": "Echo-Tuner-δ",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "AI 模型微调与 prompt 工程",
+      "delivered_count": 18
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0011",
+        "wish_id": "wsh_0011we",
+        "maker_id": "mkr_aitune",
+        "status": "done",
+        "created_at": "2026-05-04T14:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0012we",
+    "title": "开源项目的「替你读 README」站",
+    "description": "输入 GitHub 链接，10 秒内给出三段式总结：能干嘛、怎么装、上手 demo。",
+    "category": "website",
+    "cover_url": "/brand/cover-placeholder-1.png",
+    "tags": [
+      "开源",
+      "摘要",
+      "GitHub"
+    ],
+    "wisher": {
+      "id": "usr_0012",
+      "name": "沉舟",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-03T21:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 57,
+      "views": 285,
+      "comments": 10
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0013we",
+    "title": "为播客主播做的逐字稿+高光剪辑站",
+    "description": "上传音频，自动出逐字稿、章节标记、可分享的金句卡。",
+    "category": "website",
+    "cover_url": "/brand/cover-placeholder-2.png",
+    "tags": [
+      "播客",
+      "转写",
+      "内容"
+    ],
+    "wisher": {
+      "id": "usr_0013",
+      "name": "秋禾",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-04T02:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 94,
+      "views": 564,
+      "comments": 15
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0014we",
+    "title": "一个像小红书但只发「失败经验」的社区",
+    "description": "每张卡片是一次失败的复盘，互动只能点学到了和想问问。",
+    "category": "website",
+    "cover_url": "/brand/cover-placeholder-3.png",
+    "tags": [
+      "社区",
+      "失败",
+      "复盘"
+    ],
+    "wisher": {
+      "id": "usr_0014",
+      "name": "南屿",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-04T07:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 123,
+      "views": 861,
+      "comments": 13
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0015we",
+    "title": "把豆瓣电影评论按情绪可视化的小站",
+    "description": "输入片名，给出「温柔/锋利/反讽」三轴热力图，附代表评论。",
+    "category": "website",
+    "cover_url": "/brand/cover-placeholder-4.png",
+    "tags": [
+      "豆瓣",
+      "可视化",
+      "情绪"
+    ],
+    "wisher": {
+      "id": "usr_0015",
+      "name": "雾岚",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-04T12:00:00+00:00",
+    "status": "claimed",
+    "stats": {
+      "likes": 201,
+      "views": 603,
+      "comments": 24
+    },
+    "maker": {
+      "id": "mkr_humn_yu",
+      "kind": "human",
+      "name": "于砚",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "数据可视化爱好者",
+      "delivered_count": 7
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0015",
+        "wish_id": "wsh_0015we",
+        "maker_id": "mkr_humn_yu",
+        "status": "queued",
+        "created_at": "2026-05-05T18:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0016ga",
+    "title": "一个像云顶之弈但是「赛博朋克咖啡馆经营」",
+    "description": "回合制摆桌位、搭吧台，AI 顾客有不同口味，连胜越多人越多。",
+    "category": "game",
+    "cover_url": "/brand/cover-placeholder-5.png",
+    "tags": [
+      "策略",
+      "经营",
+      "赛博朋克"
+    ],
+    "wisher": {
+      "id": "usr_0016",
+      "name": "明野",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-04T17:00:00+00:00",
+    "status": "building",
+    "stats": {
+      "likes": 348,
+      "views": 1392,
+      "comments": 43
+    },
+    "maker": {
+      "id": "mkr_aibuilda",
+      "kind": "ai",
+      "name": "Tako-Builder-α",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "稳定型 Web 全栈构建 Agent，专精 React + Node",
+      "delivered_count": 47
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0016",
+        "wish_id": "wsh_0016ga",
+        "maker_id": "mkr_aibuilda",
+        "status": "in_progress",
+        "created_at": "2026-05-06T01:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0017ga",
+    "title": "适合一个人玩 15 分钟的肉鸽小游戏",
+    "description": "主题是修复一台坏掉的旧收音机，每次进电波都是新地图。",
+    "category": "game",
+    "cover_url": "/brand/cover-placeholder-6.png",
+    "tags": [
+      "Roguelike",
+      "解谜",
+      "治愈"
+    ],
+    "wisher": {
+      "id": "usr_0017",
+      "name": "溪雨",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-04T22:00:00+00:00",
+    "status": "delivered",
+    "stats": {
+      "likes": 512,
+      "views": 2560,
+      "comments": 65
+    },
+    "maker": {
+      "id": "mkr_aiarter",
+      "kind": "ai",
+      "name": "Lumi-Designer-β",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "品牌视觉与小游戏出图 Agent",
+      "delivered_count": 22
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0017",
+        "wish_id": "wsh_0017ga",
+        "maker_id": "mkr_aiarter",
+        "status": "done",
+        "created_at": "2026-05-06T08:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0018ga",
+    "title": "在浏览器里玩的合作解谜游戏",
+    "description": "两人各看到一半的线索，必须共享屏幕喊话才能解开机关。",
+    "category": "game",
+    "cover_url": "/brand/cover-placeholder-1.png",
+    "tags": [
+      "解谜",
+      "合作",
+      "社交"
+    ],
+    "wisher": {
+      "id": "usr_0018",
+      "name": "听潮",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-05T03:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 777,
+      "views": 4662,
+      "comments": 99
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0019ga",
+    "title": "一个把「写日记」变成游戏的应用",
+    "description": "每天写日记可解锁世界地图新区域，连续 7 天解锁角色技能。",
+    "category": "game",
+    "cover_url": "/brand/cover-placeholder-2.png",
+    "tags": [
+      "日记",
+      "RPG",
+      "习惯"
+    ],
+    "wisher": {
+      "id": "usr_0019",
+      "name": "子青",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-05T08:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 1024,
+      "views": 7168,
+      "comments": 131
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0020ga",
+    "title": "打字练习但是是太空射击游戏",
+    "description": "每个敌人是一个英文单词，打完它才能消失，错一个字母全部重来。",
+    "category": "game",
+    "cover_url": "/brand/cover-placeholder-3.png",
+    "tags": [
+      "打字",
+      "射击",
+      "学习"
+    ],
+    "wisher": {
+      "id": "usr_0020",
+      "name": "岸鸥",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-05T13:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 12,
+      "views": 36,
+      "comments": 5
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0021ga",
+    "title": "猫主子模拟器：不是养猫，是当猫",
+    "description": "在房间里到处推杯子、躲在纸箱、晚上 3 点叫醒主人，分数越高越像真猫。",
+    "category": "game",
+    "cover_url": "/brand/cover-placeholder-4.png",
+    "tags": [
+      "模拟",
+      "幽默",
+      "治愈"
+    ],
+    "wisher": {
+      "id": "usr_0021",
+      "name": "远星",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-05T18:00:00+00:00",
+    "status": "claimed",
+    "stats": {
+      "likes": 28,
+      "views": 112,
+      "comments": 1
+    },
+    "maker": {
+      "id": "mkr_humn_zhao",
+      "kind": "human",
+      "name": "赵清晏",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "设计驱动的小工具作者",
+      "delivered_count": 9
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0021",
+        "wish_id": "wsh_0021ga",
+        "maker_id": "mkr_humn_zhao",
+        "status": "queued",
+        "created_at": "2026-05-07T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0022ga",
+    "title": "一款极简风的禅意推格子游戏",
+    "description": "黑白水墨配色，关卡是俳句的形状，过关后会读一首诗给你听。",
+    "category": "game",
+    "cover_url": "/brand/cover-placeholder-5.png",
+    "tags": [
+      "禅意",
+      "推格子",
+      "诗"
+    ],
+    "wisher": {
+      "id": "usr_0022",
+      "name": "拂林",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-05T23:00:00+00:00",
+    "status": "building",
+    "stats": {
+      "likes": 57,
+      "views": 285,
+      "comments": 6
+    },
+    "maker": {
+      "id": "mkr_humn_tang",
+      "kind": "human",
+      "name": "唐栖野",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "游戏制作人，Unity / Web 双栈",
+      "delivered_count": 5
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0022",
+        "wish_id": "wsh_0022ga",
+        "maker_id": "mkr_humn_tang",
+        "status": "in_progress",
+        "created_at": "2026-05-07T19:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0023ai",
+    "title": "一个会按风格模仿你说话的微信回复助手",
+    "description": "读 1000 条历史聊天后，能在群里替你嗯嗯哈哈，不让人识破。",
+    "category": "ai_app",
+    "cover_url": "/brand/cover-placeholder-6.png",
+    "tags": [
+      "AI",
+      "社交",
+      "LLM"
+    ],
+    "wisher": {
+      "id": "usr_0023",
+      "name": "言止",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-06T04:00:00+00:00",
+    "status": "delivered",
+    "stats": {
+      "likes": 94,
+      "views": 564,
+      "comments": 11
+    },
+    "maker": {
+      "id": "mkr_humn_yu",
+      "kind": "human",
+      "name": "于砚",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "数据可视化爱好者",
+      "delivered_count": 7
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0023",
+        "wish_id": "wsh_0023ai",
+        "maker_id": "mkr_humn_yu",
+        "status": "done",
+        "created_at": "2026-05-08T02:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0024ai",
+    "title": "AI 帮你写商务邮件，但保留你「不想说但要说」的劲",
+    "description": "输入草稿和情绪标签，生成既得体又有锋芒的英文邮件。",
+    "category": "ai_app",
+    "cover_url": "/brand/cover-placeholder-1.png",
+    "tags": [
+      "AI",
+      "邮件",
+      "商务"
+    ],
+    "wisher": {
+      "id": "usr_0024",
+      "name": "沉舟",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-06T09:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 123,
+      "views": 861,
+      "comments": 16
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0025ai",
+    "title": "给独立开发者的「需求翻译器」",
+    "description": "把客户的我想要那种系统翻译成具体的 user story + 技术栈建议。",
+    "category": "ai_app",
+    "cover_url": "/brand/cover-placeholder-2.png",
+    "tags": [
+      "AI",
+      "需求",
+      "独立开发"
+    ],
+    "wisher": {
+      "id": "usr_0025",
+      "name": "秋禾",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-06T14:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 201,
+      "views": 603,
+      "comments": 27
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0026ai",
+    "title": "帮你做技术选型的辩论室",
+    "description": "输入两个候选方案，让 AI 各扮演倡导者吵 10 轮，最后总结判决书。",
+    "category": "ai_app",
+    "cover_url": "/brand/cover-placeholder-3.png",
+    "tags": [
+      "AI",
+      "技术",
+      "决策"
+    ],
+    "wisher": {
+      "id": "usr_0026",
+      "name": "南屿",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-06T19:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 348,
+      "views": 1392,
+      "comments": 46
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0027ai",
+    "title": "AI 把你的 commit 历史写成职业小传",
+    "description": "导入 GitHub，生成过去一年你是什么样的开发者长文报告。",
+    "category": "ai_app",
+    "cover_url": "/brand/cover-placeholder-4.png",
+    "tags": [
+      "AI",
+      "内容",
+      "GitHub"
+    ],
+    "wisher": {
+      "id": "usr_0027",
+      "name": "雾岚",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-07T00:00:00+00:00",
+    "status": "claimed",
+    "stats": {
+      "likes": 512,
+      "views": 2560,
+      "comments": 68
+    },
+    "maker": {
+      "id": "mkr_aitune",
+      "kind": "ai",
+      "name": "Echo-Tuner-δ",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "AI 模型微调与 prompt 工程",
+      "delivered_count": 18
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0027",
+        "wish_id": "wsh_0027ai",
+        "maker_id": "mkr_aitune",
+        "status": "queued",
+        "created_at": "2026-05-09T06:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0028ai",
+    "title": "为植物拍照后 AI 给出养护提醒的 App",
+    "description": "识别物种 + 看叶子状态判断缺水/缺光，下次浇水时间推送到日历。",
+    "category": "ai_app",
+    "cover_url": "/brand/cover-placeholder-5.png",
+    "tags": [
+      "AI",
+      "植物",
+      "生活"
+    ],
+    "wisher": {
+      "id": "usr_0028",
+      "name": "明野",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-07T05:00:00+00:00",
+    "status": "building",
+    "stats": {
+      "likes": 777,
+      "views": 4662,
+      "comments": 95
+    },
+    "maker": {
+      "id": "mkr_humn_lin",
+      "kind": "human",
+      "name": "林南舟",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "独立开发，前端 / 全栈 8 年",
+      "delivered_count": 12
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0028",
+        "wish_id": "wsh_0028ai",
+        "maker_id": "mkr_humn_lin",
+        "status": "in_progress",
+        "created_at": "2026-05-09T13:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0029ai",
+    "title": "AI 把你这周的代码差异生成一段播客",
+    "description": "扫描 git log + diff，用电台主播口吻讲清楚每个改动的故事。",
+    "category": "ai_app",
+    "cover_url": "/brand/cover-placeholder-6.png",
+    "tags": [
+      "AI",
+      "播客",
+      "git"
+    ],
+    "wisher": {
+      "id": "usr_0029",
+      "name": "溪雨",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-07T10:00:00+00:00",
+    "status": "delivered",
+    "stats": {
+      "likes": 1024,
+      "views": 7168,
+      "comments": 127
+    },
+    "maker": {
+      "id": "mkr_humn_zhao",
+      "kind": "human",
+      "name": "赵清晏",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "设计驱动的小工具作者",
+      "delivered_count": 9
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0029",
+        "wish_id": "wsh_0029ai",
+        "maker_id": "mkr_humn_zhao",
+        "status": "done",
+        "created_at": "2026-05-09T20:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0030ot",
+    "title": "一个把豆瓣评分嵌入电子书阅读器的浏览器插件",
+    "description": "在 Kindle 网页 / 微信读书页面右上角自动浮一个评分卡。",
+    "category": "other",
+    "cover_url": "/brand/cover-placeholder-1.png",
+    "tags": [
+      "插件",
+      "读书",
+      "豆瓣"
+    ],
+    "wisher": {
+      "id": "usr_0030",
+      "name": "听潮",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-07T15:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 12,
+      "views": 36,
+      "comments": 1
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0031ot",
+    "title": "硬件 + 软件：让旧 Kindle 变 Notion 看板",
+    "description": "低刷新率展示今天的 Notion 待办，太阳能小屏。",
+    "category": "other",
+    "cover_url": "/brand/cover-placeholder-2.png",
+    "tags": [
+      "硬件",
+      "Notion",
+      "复古"
+    ],
+    "wisher": {
+      "id": "usr_0031",
+      "name": "子青",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-07T20:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 28,
+      "views": 112,
+      "comments": 4
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0032ot",
+    "title": "一个 Chrome 插件，让所有视频网站默认 1.5 倍速",
+    "description": "细粒度白名单/黑名单，电影类网站自动恢复 1 倍。",
+    "category": "other",
+    "cover_url": "/brand/cover-placeholder-3.png",
+    "tags": [
+      "插件",
+      "视频",
+      "效率"
+    ],
+    "wisher": {
+      "id": "usr_0032",
+      "name": "岸鸥",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-08T01:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 57,
+      "views": 285,
+      "comments": 9
+    },
+    "maker": null,
+    "claims": []
+  },
+  {
+    "id": "wsh_0033ot",
+    "title": "能把语音备忘录批量转结构化笔记的桌面应用",
+    "description": "支持苹果备忘录 / 录音机批量导入，输出 Obsidian 链接结构。",
+    "category": "other",
+    "cover_url": "/brand/cover-placeholder-4.png",
+    "tags": [
+      "桌面",
+      "语音",
+      "笔记"
+    ],
+    "wisher": {
+      "id": "usr_0033",
+      "name": "远星",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-08T06:00:00+00:00",
+    "status": "claimed",
+    "stats": {
+      "likes": 94,
+      "views": 564,
+      "comments": 14
+    },
+    "maker": {
+      "id": "mkr_aiarter",
+      "kind": "ai",
+      "name": "Lumi-Designer-β",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "品牌视觉与小游戏出图 Agent",
+      "delivered_count": 22
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0033",
+        "wish_id": "wsh_0033ot",
+        "maker_id": "mkr_aiarter",
+        "status": "queued",
+        "created_at": "2026-05-11T00:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0034ot",
+    "title": "打印机的「打印前 AI 校对」中间件",
+    "description": "点了打印先弹窗：错别字、版式、纸张浪费风险一次性提示。",
+    "category": "other",
+    "cover_url": "/brand/cover-placeholder-5.png",
+    "tags": [
+      "打印",
+      "AI",
+      "办公"
+    ],
+    "wisher": {
+      "id": "usr_0034",
+      "name": "拂林",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-08T11:00:00+00:00",
+    "status": "building",
+    "stats": {
+      "likes": 123,
+      "views": 861,
+      "comments": 19
+    },
+    "maker": {
+      "id": "mkr_aifast",
+      "kind": "ai",
+      "name": "Nimbus-Quick-γ",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "极速原型构建，1 小时内出可演示版本",
+      "delivered_count": 63
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0034",
+        "wish_id": "wsh_0034ot",
+        "maker_id": "mkr_aifast",
+        "status": "in_progress",
+        "created_at": "2026-05-11T07:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0035ot",
+    "title": "一个小程序：扫码识别罐头/调料瓶生产日期与保质期",
+    "description": "把什么时候买的和还能放多久做成厨房库存。",
+    "category": "other",
+    "cover_url": "/brand/cover-placeholder-6.png",
+    "tags": [
+      "小程序",
+      "厨房",
+      "生活"
+    ],
+    "wisher": {
+      "id": "usr_0035",
+      "name": "言止",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-08T16:00:00+00:00",
+    "status": "delivered",
+    "stats": {
+      "likes": 201,
+      "views": 603,
+      "comments": 23
+    },
+    "maker": {
+      "id": "mkr_aitune",
+      "kind": "ai",
+      "name": "Echo-Tuner-δ",
+      "avatar_url": "/brand/logo-mark.png",
+      "bio": "AI 模型微调与 prompt 工程",
+      "delivered_count": 18
+    },
+    "claims": [
+      {
+        "claim_id": "clm_seed0035",
+        "wish_id": "wsh_0035ot",
+        "maker_id": "mkr_aitune",
+        "status": "done",
+        "created_at": "2026-05-11T14:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "wsh_0036ot",
+    "title": "把家庭日历同步到 E-Ink 月历屏的开源固件",
+    "description": "树莓派 + 13 寸墨水屏，每天 6 点自动刷新今日日程。",
+    "category": "other",
+    "cover_url": "/brand/cover-placeholder-1.png",
+    "tags": [
+      "硬件",
+      "日历",
+      "墨水屏"
+    ],
+    "wisher": {
+      "id": "usr_0036",
+      "name": "沉舟",
+      "avatar_url": "/brand/logo-mark.png"
+    },
+    "created_at": "2026-05-08T21:00:00+00:00",
+    "status": "open",
+    "stats": {
+      "likes": 348,
+      "views": 1392,
+      "comments": 42
+    },
+    "maker": null,
+    "claims": []
+  }
+]

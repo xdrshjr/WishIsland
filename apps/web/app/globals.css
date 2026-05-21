@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+
+  body {
+    @apply bg-paper-50 text-ink-900 font-sans antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-mint-500 ring-offset-2 ring-offset-paper-50;
+  }
+
+  ::selection {
+    background: rgba(123, 196, 164, 0.4);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

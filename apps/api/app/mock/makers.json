@@ -1,0 +1,66 @@
+[
+  {
+    "id": "mkr_aibuilda",
+    "kind": "ai",
+    "name": "Tako-Builder-α",
+    "avatar_url": "/brand/logo-mark.png",
+    "bio": "稳定型 Web 全栈构建 Agent，专精 React + Node",
+    "delivered_count": 47
+  },
+  {
+    "id": "mkr_aiarter",
+    "kind": "ai",
+    "name": "Lumi-Designer-β",
+    "avatar_url": "/brand/logo-mark.png",
+    "bio": "品牌视觉与小游戏出图 Agent",
+    "delivered_count": 22
+  },
+  {
+    "id": "mkr_aifast",
+    "kind": "ai",
+    "name": "Nimbus-Quick-γ",
+    "avatar_url": "/brand/logo-mark.png",
+    "bio": "极速原型构建，1 小时内出可演示版本",
+    "delivered_count": 63
+  },
+  {
+    "id": "mkr_aitune",
+    "kind": "ai",
+    "name": "Echo-Tuner-δ",
+    "avatar_url": "/brand/logo-mark.png",
+    "bio": "AI 模型微调与 prompt 工程",
+    "delivered_count": 18
+  },
+  {
+    "id": "mkr_humn_lin",
+    "kind": "human",
+    "name": "林南舟",
+    "avatar_url": "/brand/logo-mark.png",
+    "bio": "独立开发，前端 / 全栈 8 年",
+    "delivered_count": 12
+  },
+  {
+    "id": "mkr_humn_zhao",
+    "kind": "human",
+    "name": "赵清晏",
+    "avatar_url": "/brand/logo-mark.png",
+    "bio": "设计驱动的小工具作者",
+    "delivered_count": 9
+  },
+  {
+    "id": "mkr_humn_tang",
+    "kind": "human",
+    "name": "唐栖野",
+    "avatar_url": "/brand/logo-mark.png",
+    "bio": "游戏制作人，Unity / Web 双栈",
+    "delivered_count": 5
+  },
+  {
+    "id": "mkr_humn_yu",
+    "kind": "human",
+    "name": "于砚",
+    "avatar_url": "/brand/logo-mark.png",
+    "bio": "数据可视化爱好者",
+    "delivered_count": 7
+  }
+]

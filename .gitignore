@@ -1,0 +1,45 @@
+# Node
+node_modules/
+.pnpm-store/
+.pnpm-debug.log*
+npm-debug.log*
+yarn-error.log*
+
+# Next.js
+apps/web/.next/
+apps/web/out/
+apps/web/.turbo/
+apps/web/next-env.d.ts
+apps/web/tsconfig.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+
+# Env files (only .env.example is committed)
+.env
+.env.local
+.env.*.local
+apps/web/.env.local
+apps/api/.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build & coverage
+dist/
+build/
+coverage/
+*.log
+
+# Local orchestration / task runner state
+.agentmesh/
